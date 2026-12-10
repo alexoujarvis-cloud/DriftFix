@@ -1,0 +1,18 @@
+ViGEmClient.dll
+==============
+
+Ce fichier n'est pas ecrit par DriftFix. Il vient du projet ViGEmBus, de
+Benjamin Hoeglinger-Stelzer (Nefarius).
+
+- Source : paquet Python officiel "vgamepad" 0.2.0 (archive sdist sur PyPI).
+- Projet d'origine : https://github.com/nefarius/ViGEmBus
+- Licence : BSD-3-Clause (voir https://github.com/nefarius/ViGEmBus/blob/master/LICENSE.md)
+
+Ce fichier est distribue sans modification. DriftFix l'utilise pour creer une
+manette Xbox 360 virtuelle.
+
+Le pilote ViGEmBus lui-meme ne sont pas inclus ici. Pour l'installer :
+https://github.com/nefarius/ViGEmBus/releases/latest
+
+HidHide, pour masquer la manette physique dans les jeux :
+https://github.com/nefarius/HidHide

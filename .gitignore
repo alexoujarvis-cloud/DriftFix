@@ -1,0 +1,17 @@
+# Mesure locale, propre a chaque manette et a chaque PC
+profil.json
+
+# Build
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Paquet portable, note d'installation hors ligne et pilote : distribues par Releases
+DriftFix-autre-PC/
+DriftFix-autre-PC.zip
+LIRE-MOI.txt
+vendor/*.msi
